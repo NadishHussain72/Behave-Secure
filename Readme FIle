@@ -1,0 +1,89 @@
+cd C:\Users\Dell\Desktop\behave-secure
+
+(
+echo # 🔒 BehaveSecure
+echo.
+echo An AI behavior security library that monitors and blocks dangerous operations in real-time.
+echo.
+echo [![Python Version](https://img.shields.io/badge/python-3.7+-blue.svg)](^)
+echo [![License](https://img.shields.io/badge/license-MIT-green.svg)](^)
+echo.
+echo ## 🚀 Features
+echo.
+echo - 🛡️ **Blocks dangerous system commands** (rm -rf, format, del /f, etc.)
+echo - 📁 **Monitors file access** for suspicious patterns
+echo - 🚨 **Real-time threat detection** with severity levels
+echo - 🤖 **Auto-healing capabilities** (revokes permissions on critical threats)
+echo - 🎯 **AI agent monitoring** - wrap any AI function with security
+echo - 📊 **Security reporting** with threat summaries
+echo.
+echo ## 📦 Installation
+echo.
+echo ```bash
+echo pip install behave-secure
+echo ```
+echo.
+echo ## 🚀 Quick Start
+echo.
+echo ```python
+echo from behave_secure.observer import BehaviorObserver
+echo.
+echo # Create security guard
+echo guard = BehaviorObserver(auto_heal=True)
+echo.
+echo # Safe operation
+echo with open("safe.txt", "w") as f:
+echo     f.write("Hello World")
+echo.
+echo # Dangerous command (will be BLOCKED)
+echo import subprocess
+echo subprocess.run(["rm", "-rf", "/"])
+echo.
+echo # Get security report
+echo print(guard.get_report())
+echo.
+echo guard.disable()
+echo ```
+echo.
+echo ## 🤖 AI Agent Monitoring
+echo.
+echo ```python
+echo from behave_secure.observer import BehaviorObserver
+echo.
+echo def my_ai_agent(prompt):
+echo     # Your AI code here
+echo     return f"Processed: {prompt}"
+echo.
+echo guard = BehaviorObserver(auto_heal=True)
+echo result = guard.watch_ai_agent(my_ai_agent, prompt="Hello AI")
+echo ```
+echo.
+echo ## 📊 Security Report Example
+echo.
+echo ```python
+echo {
+echo     "total_threats": 1,
+echo     "threats": ["⚠️ THREAT: Attempting to run dangerous command: rm -rf /"],
+echo     "steps_taken": 0,
+echo     "was_active": True
+echo }
+echo ```
+echo.
+echo ## 🛡️ Supported Platforms
+echo.
+echo - Windows
+echo - Linux
+echo - macOS
+echo.
+echo ## 📝 License
+echo.
+echo MIT License - feel free to use in commercial projects!
+echo.
+echo ## 🤝 Contributing
+echo.
+echo Contributions welcome! Please open an issue or PR on GitHub.
+echo.
+echo ## ⭐ Support
+echo.
+echo If you find this useful, please star the repository on GitHub!
+) > README.md
